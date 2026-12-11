@@ -26,6 +26,7 @@ Este repositório reúne decisões arquiteturais e técnicas para consulta por p
 | [0018](0018-build-disposable-pre-release-versions-from-every-integration-into-develop.md) | Aceita | Gera builds de pré-release descartáveis a cada integração na `develop`, versionados a partir da última tag alcançável. |
 | [0019](0019-expose-the-build-assigned-version-at-runtime.md) | Aceita | Exige que backends e aplicações de navegador exponham em runtime a versão atribuída no build, deixando o mecanismo a cargo de cada framework. |
 | [0020](0020-pin-every-build-and-deployment-input-to-an-exact-immutable-version.md) | Aceita | Fixa em versão exata e imutável tudo o que influencia build e deploy: pacotes NuGet e npm com lock files, SDKs e runtimes, imagens Docker por digest, actions por SHA e runners versionados, além de implantar artefatos pela versão exata. |
+| [0021](0021-monitor-and-apply-updates-to-dependencies-toolchains-images-and-published-artifacts-continuously.md) | Aceita | Monitora continuamente pacotes, frameworks, SDKs, imagens, actions, ferramentas e artefatos publicados, aplicando atualizações por pull requests validados com prazos por severidade, upgrades maiores planejados antes do fim do suporte e revisão trimestral de ciclo de vida; no GitHub, via Dependabot, dependency review e varredura agendada das imagens implantadas. |
 
 ## Ferramentas e créditos
 

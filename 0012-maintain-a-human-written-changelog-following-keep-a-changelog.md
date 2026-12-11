@@ -15,6 +15,8 @@ links:
   kind: relatesto
 - target: 17
   kind: relatesto
+- target: 21
+  kind: relatesto
 ---
 
 # 12. Maintain a human-written changelog following Keep a Changelog
